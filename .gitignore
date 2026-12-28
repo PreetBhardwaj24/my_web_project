@@ -1,0 +1,11 @@
+# environment variables
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# dependencies & build output
+node_modules/
+dist/
+build/
